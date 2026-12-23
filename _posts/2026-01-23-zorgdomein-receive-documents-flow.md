@@ -1,6 +1,7 @@
 ---
 title: "Zorgdomein Receive Documents Flow Explained: Secure Certificate-Based .NET Architecture"
 date: 2026-01-24
+published: false
 image: /assets/images/Zorgdomain-FHIR-Integration.png
 header:
   teaser: 
