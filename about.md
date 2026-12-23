@@ -15,3 +15,5 @@ Recent work includes helping an Australian HVAC reseller cut quote time from 15 
 The owners I work with usually want the same things: faster quotes, clearer job status, fewer remakes, records they can produce quickly, and more of their own time back. I focus on one costly problem at a time, prove it works, and then move to the next.
 
 On this site I share practical guides and honest opinions on quoting, job tracking, spreadsheets, ERPs, compliance and hiring. If you want to know what is slowing your shop down, send me a message on LinkedIn with the word SHOP. I will reply with how I would fix it.
+
+---
